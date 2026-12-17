@@ -1,0 +1,1 @@
+{"name":"doomsday","private":true,"scripts":{"build":"node build.cjs","start":"node build.cjs serve","dev":"node build.cjs serve"},"dependencies":{"react":"19.3.1","react-dom":"19.3.1"},"devDependencies":{"esbuild":"0.28.2"}}
